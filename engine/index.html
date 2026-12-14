@@ -1,0 +1,4 @@
+<!doctype html><meta charset="utf-8"><body style="margin:0;background:#111"><canvas id="c" width="1080" height="1920" style="height:100vh"></canvas>
+<script type="importmap">{"imports":{"three":"/skill/engine/vendor/three.module.js"}}</script>
+<script src="/skill/engine/timeline.js"></script>
+<script type="module">import(location.hash === '#cast' ? '/skill/engine/castbook.js' : '/skill/engine/stage.js').catch(e => { globalThis.STAGE_ERROR = String(e && e.stack || e); });</script>

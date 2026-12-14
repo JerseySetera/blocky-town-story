@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+stories/
+assets/cast/*/
+.DS_Store
